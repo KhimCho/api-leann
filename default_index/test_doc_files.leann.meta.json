@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "backend_name": "hnsw",
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "dimensions": 1024,
+  "backend_kwargs": {
+    "graph_degree": 32,
+    "complexity": 64,
+    "is_compact": true,
+    "is_recompute": true,
+    "num_threads": 1
+  },
+  "embedding_mode": "openai",
+  "passage_sources": [
+    {
+      "type": "jsonl",
+      "path": "test_doc_files.leann.passages.jsonl",
+      "index_path": "test_doc_files.leann.passages.idx",
+      "path_relative": "test_doc_files.leann.passages.jsonl",
+      "index_path_relative": "test_doc_files.leann.passages.idx"
+    }
+  ],
+  "is_compact": true,
+  "is_pruned": true
+}
